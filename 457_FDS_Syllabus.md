@@ -94,7 +94,7 @@ Gaussian processes and dimensionality reduction.
 ## Working with AI: the ground rules
 
 Using AI assistants (Copilot, Claude, ChatGPT, Gemini, or whatever ships next
-month) is **allowed and expected** on all labs and take-home exams. Professional research in 2026 involves these tools, and "realistic
+month) is **allowed and expected** on all labs, the take-home midterm and the capstone. Professional research in 2026 involves these tools, and "realistic
 research conditions," the founding ethos of this course, now includes them.
 The University provides every student free access to Microsoft Copilot, so
 every assignment is designed to be completable with free-tier tools; no one
@@ -110,9 +110,6 @@ The rules:
   checking the assumptions and catching the errors. Turning in unverified AI output is turning in
   someone else's work with your name on it. As you'll discover in this course,
   unverified AI output is frequently, confidently wrong.
-- **You must be able to defend it.** Any submission can be selected for a
-  short oral defense: you and your notebook, a few minutes of questions about why you made the choices you made. If you cannot explain your own submission, it isn't
-  your submission, and it will be graded accordingly.
 - **The line.** Discussing problems with classmates: encouraged. Using AI and
   documenting it: encouraged. Sharing solutions with each other: cheating.
   Misrepresenting AI work as verified, or fabricating your AI-use appendix:
@@ -120,9 +117,9 @@ The rules:
 
 ## Grading
 
-Your grade combines two tracks. **Track A** (quizzes, oral components) is done
+Your grade combines two tracks. **Track A** (quizzes) is done
 live and AI-free, and certifies the statistical reasoning you carry in your
-own head. **Track B** (labs, take-home exam components, the capstone) is
+own head. **Track B** (labs, the take-home midterm, the capstone) is
 open-book, open-AI, and documented, and certifies that you can do, and stand
 behind, a real analysis. You need both to do well; neither can be delegated to
 a machine. Attendance is at your own discretion. Extra credit is rare; the
@@ -141,8 +138,10 @@ office hours.
 | Labs (roughly weekly, AI-in-the-loop, documented) | 25% |
 | In-class quizzes (short, written, AI-free) | 15% |
 | Midterm (take-home, graded like a lab) | 20% |
-| Final (take-home, graded like a lab) | 20% |
-| Capstone (notebook, video & lightning talk) | 20% |
+| Capstone video | 20% |
+| Capstone notebook & lightning talk | 20% |
+
+There is no separate final exam. The capstone is the final part of the grade (40% in all).
 
 **Labs** (roughly ten, equally weighted). Each lab hands you a dataset generated specifically for you: your data, your
 noise, your truth. Your grade depends on recovering parameters you cannot look
@@ -158,7 +157,7 @@ elect to, I'll drop your lowest). Your lowest quiz is likewise dropped.
 worked Jupyter notebook; a recorded 10-minute presentation uploaded to YouTube
 (an unlisted link is fine; turn captions on) and submitted with your notebook
 by Noon on Mon Dec 7; and a 4-minute in-class lightning talk in the final week
-(ten talks per session, Dec 3 and Dec 8). The video carries the depth; the
+(nine talks on Dec 3, nine on Dec 8). The video carries the depth; the
 lightning talk is your elevator pitch, and questions on your capstone are fair
 game in the lightning-talk Q&A. Topics are chosen with me by mid-October. Graduate students taking the 4 credit hour
 option additionally deliver a written survey of how their technique is used in
@@ -182,7 +181,7 @@ syllabus.
 
 ### Assignment and exam policies
 
-Labs and the take-home midterm and final are open book, open
+Labs, the take-home midterm and the capstone are open book, open
 AI (documented, per the ground rules above). You may work in groups, and may
 discuss the assignments and ways to tackle them, but you must write/code your
 solution independently and run your analysis on your own dataset. Your data
@@ -198,12 +197,8 @@ Wednesday.
 
 Quizzes (roughly six, equally weighted) are brief written checks (10–15 minutes) at the start of class, closed-everything, roughly every other week, covering the reasoning behind what we've done: reading a corner plot, or saying why an estimator misbehaves. No computation, no AI, no notes: these certify what you carry in your own head.
 
-Oral defenses are short (5–10 minute) scheduled conversations with me or the
-TA about work you submitted. Each of you defends one lab or the midterm during the semester, drawn at random; capstone questions come in the lightning-talk Q&A. The questions are about your
-choices and your checks. They are a rehearsal for every seminar, group meeting, and thesis defense you will ever attend.
-
-The midterm and final will be posted online, and will be
-due by Noon six days later (for the final, Dec 15, during finals week). If you have a
+The midterm will be posted online, and will be
+due by Noon six days later. There is no separate final exam. If you have a
 conflict with the exam dates, please contact me as soon as possible. Make up
 examinations will have different questions. Exams include all material covered
 prior, and will require a more substantial time commitment than the weekly
@@ -231,7 +226,7 @@ late until a "F" grade is achieved, unless you have a documented medical
 excuse or you have notified me of other extenuating circumstances. Remember
 that you may drop ONE lab and one quiz from your total, for whatever reason,
 no questions asked. Missed quizzes cannot be made up (that's what the drop is
-for); missed oral defenses can be rescheduled once with advance notice. Per
+for). Per
 the university's [Student Code](https://studentcode.illinois.edu/), I will
 reasonably accommodate class absences; if I ask for an absence letter, you can
 obtain one from the Connie Frank CARE Center.
@@ -257,8 +252,8 @@ S. Oak St., Champaign, IL 61820; 217-333-1970;
 
 Plagiarism: **Don't.** Copying a classmate's solution is cheating. Using AI is allowed; lying about it is not.
 Fabricating your AI-use appendix, presenting unverified machine output as your
-own verified analysis, or having someone (or something) else sit your quiz or
-defense are all academic integrity violations, and will result at least in an
+own verified analysis, or having someone (or something) else sit your quiz
+are all academic integrity violations, and will result at least in an
 "F" for that work, possibly an "F" for the course, and referral to the Senate
 Committee for Student Discipline. Read the University of Illinois' policy on
 [plagiarism](https://studentcode.illinois.edu/article1/part4/1-402/).
@@ -307,8 +302,7 @@ that, tell me early.
 - Nov. 24 & 26, 2026: Fall break, no class
 - Dec. 3 & 8, 2026: Capstone lightning talks in class
 - Dec. 7, 2026: Capstone notebooks & videos due by Noon
-- Dec. 9, 2026: Last day of instruction
-- Dec. 9, 2026: Final take-home posted (due Dec. 15 by Noon)
+- Dec. 9, 2026: Last day of instruction (no separate final exam)
 
 ## Class schedule, Fall 2026 (subject to revision)
 
@@ -360,8 +354,7 @@ substitute or held on Zoom; watch your email for the arrangements each week.
 - **Dec 1, 3** — Large language models and AI agents: how they work, how they
   fail, and verification as a statistical problem, applying everything this
   course taught you to the machine itself (Tue and the first half of Thu).
-  **First ten lightning talks Thu Dec 3; capstone notebooks & videos due Mon
+  **First nine lightning talks Thu Dec 3; capstone notebooks & videos due Mon
   Dec 7 by Noon.**
-- **Dec 8** — Remaining ten lightning talks; course wrap. **Final posted Dec 9.**
-- **Dec 15** — Final take-home due by Noon (finals
-  period; grades are due to the Registrar Dec 22).
+- **Dec 8** *(travel; class on Zoom)* — Remaining nine lightning talks; course wrap. No separate final exam; the capstone is the final part of the grade
+  (grades are due to the Registrar Dec 22).

@@ -5,7 +5,7 @@ lab notebook header are authoritative when they disagree with this file.** Labs 
 Thursday and due the following Wednesday by Noon, as a pull request from your fork into
 `submissions/<netid>/`. You may drop one lab and one quiz.
 
-Last updated: 2026-11-11.
+Last updated: 2026-11-29.
 
 **Before class Thu Sep 24 (one time):** `conda activate astr457`, then `conda install -c conda-forge "ipykernel=6.31"`, then restart Jupyter. See `INSTALL.txt`.
 
@@ -26,7 +26,7 @@ Last updated: 2026-11-11.
 | 10 | Machine-learning classification and imbalance | Thu Nov 19 | **Wed Dec 2** (fall-break exception) | moved from Nov 12 so it does not overlap Lab 09 |
 | 11 | Neural networks to foundation-model embeddings | TBD | TBD | may not run |
 
-Lab defenses: one per student over the semester (a lab or the midterm), drawn at random. No separate midterm or final defenses. You will be told in class.
+Lab defenses are retired (Nov 16) and do not count toward your grade.
 
 ## Quizzes
 
@@ -39,9 +39,11 @@ Short, written, closed-everything, at the start of class, roughly every other we
 | 3 | Thu Oct 22 | start of class; after the midterm; Bayes and MCMC (Days 12-14) |
 | 4 | Thu Nov 5 | 40 min, 20 pts; TA-proctored; no lecture that day (moved from Tue Nov 3). Make up lost points with a page of notes on Jessie Muir's colloquium (Nov 10), due Fri Nov 13 |
 | 5 | Thu Nov 12 | start of class; ABC (Nov 3) and the machine-learning introduction (Nov 10) |
-| 6 | Tue Dec 1 (tentative) | |
+| 6 | Tue Dec 1 | start of class, 15 min; the whole term's toolkit (no transformers or LLMs) |
 
-## Exams and capstone
+## Midterm and capstone
+
+There is no separate final exam. The capstone is the final part of the grade: video 20%, notebook + lightning talk 20%.
 
 | Item | Date |
 |---|---|
@@ -49,13 +51,12 @@ Short, written, closed-everything, at the start of class, roughly every other we
 | Midterm take-home due | Wed Oct 14, Noon |
 | Capstone topic chosen with GN | by Tue Oct 20 |
 | Capstone notebook and recorded video due | Mon Dec 7, Noon |
-| Capstone lightning talks, first ten | Thu Dec 3, in class |
-| Capstone lightning talks, remaining ten | Tue Dec 8, in class |
-| Final take-home posted | Wed Dec 9 |
-| Final take-home due | Tue Dec 15, Noon |
+| Capstone lightning talks, first eight (4 min, 3 slides max, work in progress is fine; slides go in the shared deck in `LIGHTNING_TALKS.md`) | Thu Dec 3, in class |
+| Capstone lightning talks, remaining ten | Tue Dec 8, class on Zoom (go.illinois.edu/gsn) |
 
 ## Other dates
 
+- Tue Nov 17: no class (Zoom from the road could not run). Its neural-network lecture moved to Thu Nov 19, which ends at 13:20.
 - Fall break Nov 21-29: no class Nov 24 and 26, nothing due over break.
 - Last day of instruction: Wed Dec 9.
 - Colloquia are Tuesdays 3:45 pm in this classroom (Astronomy 134); the ones tied to labs are
